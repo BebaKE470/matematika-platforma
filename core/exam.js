@@ -73,11 +73,17 @@
     return typeof ans === 'string' && ans.trim() !== '';
   }
 
-  function gradeNumber(keyVal, ans) {
+  // step.tolerance (nepovinné, kladné číslo): najväčší dovolený rozdiel od kľúča v absolútnej hodnote.
+  // Hodí sa pre výsledky zaokrúhlené kalkulačkou (sínus, π); bez neho sa porovnáva presne ako zlomok.
+  function gradeNumber(keyVal, ans, step) {
     if (typeof ans !== 'string' || !ans.trim()) return false;
     if (keyVal === NONE) return ans === NONE;
     if (ans === NONE) return false;
-    return equalNumber(ans, keyVal);
+    if (equalNumber(ans, keyVal)) return true;
+    const tol = step && Number(step.tolerance);
+    if (!(tol > 0)) return false;
+    const x = parseNumber(ans), y = parseNumber(keyVal);
+    return !!x && !!y && Math.abs(x.n / x.d - y.n / y.d) <= tol + 1e-9;
   }
 
   // Žiaci často napíšu viac prvkov do jedného políčka („1, 2, 3“, „1 2 3“, „1;2;3“, „{1,2}“).
@@ -121,7 +127,7 @@
 
   function gradeStep(step, keyVal, ans) {
     if (step.kind === 'choice') return gradeChoice(keyVal, ans);
-    return step.kind === 'set' ? gradeSet(keyVal, ans) : gradeNumber(keyVal, ans);
+    return step.kind === 'set' ? gradeSet(keyVal, ans) : gradeNumber(keyVal, ans, step);
   }
 
   // overrides: { taskId: bodyZaÚlohu } — ručná úprava učiteľky (nahrádza automatické body úlohy).
