@@ -235,6 +235,36 @@ MathPlatform.registerModule({
         "items": [
           {
             "level": "zaklad",
+            "text": "Kruhový odsek má polomer 10 cm a stredový uhol 60°. Vypočítaj jeho obsah. (Odsek = výsek − trojuholník.)",
+            "answer": "Výsek: π · 10² · 60 : 360 = 100π : 6 ≈ 52,36 cm². Trojuholník: ½ · 10² · sin 60° ≈ 43,30 cm². Odsek ≈ 52,36 − 43,30 ≈ <strong>9,06 cm²</strong>."
+          },
+          {
+            "level": "zaklad",
+            "text": "Oblúk kružnice má dĺžku 5π cm a stredový uhol 30°. Aký je polomer kružnice?",
+            "answer": "l = π · r · α : 180, 5π = π · r · 30 : 180, r = <strong>30 cm</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Kruhový odsek má polomer 20 cm a stredový uhol 120°. Vypočítaj jeho obsah.",
+            "answer": "Výsek: 400π : 3 ≈ 418,88 cm². Trojuholník: ½ · 20² · sin 120° ≈ 173,21 cm². Odsek ≈ <strong>245,7 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Oblúk kružnice má dĺžku 3π cm a stredový uhol 22°30′. Aký je polomer? (22°30′ = 22,5°.)",
+            "answer": "3π = π · r · 22,5 : 180, r = 3 · 180 : 22,5 = <strong>24 cm</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Medzikružie má obsah 75π cm² a vnútorný polomer 5 cm. Aká je šírka medzikružia?",
+            "answer": "π(R² − 5²) = 75π, R² − 25 = 75, R = 10 cm. Šírka = 10 − 5 = <strong>5 cm</strong>."
+          },
+          {
+            "level": "bonus",
+            "text": "Dve rovné cesty zvierajú v strede kruhového námestia s polomerom 50 m uhol 70°. Aká je vzdialenosť ich koncov (tetiva) a dĺžka oblúka medzi nimi?",
+            "answer": "Tetiva = 2 · 50 · sin 35° ≈ <strong>57,4 m</strong>. Oblúk = π · 50 · 70 : 180 ≈ <strong>61,1 m</strong>."
+          },
+          {
+            "level": "zaklad",
             "text": "Kruh má polomer 4 cm. Vypočítaj obvod a obsah.",
             "answer": "o = 2π · 4 = <strong>8π cm</strong>, S = π · 16 = <strong>16π cm²</strong>"
           },

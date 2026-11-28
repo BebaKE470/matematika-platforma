@@ -248,6 +248,26 @@ MathPlatform.registerModule({
         "items": [
           {
             "level": "zaklad",
+            "text": "Pravidelný šesťuholník je vpísaný do kružnice s polomerom 8 cm. Vypočítaj jeho obvod a obsah. (Šesť trojuholníkov so spoločným vrcholom v strede je rovnostranných.)",
+            "answer": "Strana a = r = 8 cm, o = 6 · 8 = <strong>48 cm</strong>. Obsah rovnostranného trojuholníka: (√3 : 4) · 8² = 16√3, S = 6 · 16√3 = 96√3 ≈ <strong>166,3 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Pravidelný päťuholník je vpísaný do kružnice s polomerom 12 cm. Rozdeľ ho na päť rovnoramenných trojuholníkov a vypočítaj dĺžku strany, obvod a obsah.",
+            "answer": "Stredový uhol 360° : 5 = 72°. Strana a = 2 · 12 · sin 36° ≈ <strong>14,11 cm</strong>, o ≈ <strong>70,53 cm</strong>. Obsah trojuholníka ½ · 12² · sin 72° ≈ 68,48 cm², S = 5 · 68,48 ≈ <strong>342,4 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Pravidelný sedemuholník je vpísaný do kružnice s polomerom 9 cm. Vypočítaj jeho obvod a obsah.",
+            "answer": "Stredový uhol 360° : 7 ≈ 51,43°. Strana a = 2 · 9 · sin 25,71° ≈ <strong>7,81 cm</strong>, o ≈ <strong>54,67 cm</strong>. S = 7 · ½ · 9² · sin 51,43° ≈ <strong>221,7 cm²</strong>."
+          },
+          {
+            "level": "bonus",
+            "text": "Pravidelný desaťuholník je vpísaný do kružnice s priemerom 20 cm. Vypočítaj jeho obvod a obsah.",
+            "answer": "r = 10 cm, stredový uhol 36°. Strana a = 2 · 10 · sin 18° ≈ <strong>6,18 cm</strong>, o ≈ <strong>61,80 cm</strong>. S = 10 · ½ · 10² · sin 36° ≈ <strong>293,9 cm²</strong>."
+          },
+          {
+            "level": "zaklad",
             "text": "Aký je súčet vnútorných uhlov deväťuholníka?",
             "answer": "(9 − 2) · 180° = 7 · 180° = <strong>1260°</strong>"
           },

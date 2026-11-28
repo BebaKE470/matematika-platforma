@@ -253,6 +253,36 @@ MathPlatform.registerModule({
         "items": [
           {
             "level": "zaklad",
+            "text": "Obdĺžnik má obvod 3600 mm a jednu stranu 5,4 dm. Vypočítaj druhú stranu a obsah v cm².",
+            "answer": "Všetko v cm: o = 360 cm, a = 54 cm. a + b = 180, b = <strong>126 cm</strong>. S = 54 · 126 = <strong>6 804 cm²</strong>."
+          },
+          {
+            "level": "zaklad",
+            "text": "Strany obdĺžnika sú v pomere 4 : 5 a jeho obvod je 54 cm. Vypočítaj obsah.",
+            "answer": "Strany 4k a 5k, 2 · 9k = 54, k = 3. Strany 12 cm a 15 cm, S = <strong>180 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Základňa a výška trojuholníka sú v pomere 4 : 5, obsah je 160 cm². Vypočítaj základňu a výšku.",
+            "answer": "½ · 4k · 5k = 10k² = 160, k = 4. Základňa <strong>16 cm</strong>, výška <strong>20 cm</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Rovnoramenný lichobežník má dlhšiu základňu 24 cm, výšku 10 cm a uhol pri základni 45°. Vypočítaj obvod a obsah.",
+            "answer": "Pri 45° je úsek na základni rovný výške, 10 cm. Kratšia základňa 24 − 2 · 10 = 4 cm. Rameno 10√2 ≈ 14,14 cm. o ≈ 24 + 4 + 2 · 14,14 ≈ <strong>56,3 cm</strong>, S = ½ · (24 + 4) · 10 = <strong>140 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Kruhová fontána s priemerom 6 m je v parku s plochou 1 800 m². Koľko percent plochy parku zaberá?",
+            "answer": "S = π · 3² = 9π ≈ 28,27 m². 28,27 : 1800 ≈ 0,0157, čiže ≈ <strong>1,6 %</strong>."
+          },
+          {
+            "level": "bonus",
+            "text": "Kuchyňa má podlahu 4 m × 3 m a výšku 2,5 m. Obkladajú sa všetky steny okrem dvoch dverí 0,9 m × 2 m a okna 1,2 m × 1,5 m. Na odpad sa počíta 5 %. Obkladačky 20 cm × 20 cm sa predávajú po 10 kusov. Koľko balení treba?",
+            "answer": "Steny: 2 · (4 + 3) · 2,5 = 35 m². Otvory: 2 · 1,8 + 1,8 = 5,4 m². Obklad 29,6 m², s odpadom 29,6 · 1,05 = 31,08 m². Obkladačka 0,04 m², 31,08 : 0,04 = 777 ks, 777 : 10 → <strong>78 balení</strong>."
+          },
+          {
+            "level": "zaklad",
             "html": "Preveď: 3,2 m² = ? cm²; 5 a = ? m²; 0,4 ha = ? m²; 25 000 cm² = ? m².",
             "answer": "32 000 cm²; 500 m²; 4 000 m²; 2,5 m²."
           },
