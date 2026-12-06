@@ -31,7 +31,7 @@ MathPlatform.registerModule({
       'práca s percentami v praktických situáciách'
     ],
     enrichment: [
-      'Bonusová úloha: najmenšie číslo so zvyškom 1 pri delení viacerými číslami (NSN + 1).'
+      'Príprava nemá bonusovú úlohu; má rovnakú stavbu ako skrátená ostrá písomka (8 úloh, 31 b).'
     ],
     flow: [
       '5 min: pripojenie žiakov kódom/QR (všetci riešia rovnaké zadanie, bez skupín)',
@@ -40,16 +40,17 @@ MathPlatform.registerModule({
       'po hodine: v analýze triedy nájdi úlohy a kroky, ktoré robili triede problém, a prejdi ich pred ostrou písomkou; známku nezapisuj'
     ],
     diagnostics: [
-      'úloha 1: ktoré pojmy žiaci zamieňajú (napr. NSD a NSN, percento a základ)',
+      'úloha 1: ktoré pojmy žiaci zamieňajú (napr. prvočíslo a zložené číslo, percento a základ)',
       'úloha 2: či žiak správne používa kritériá deliteľnosti',
       'úloha 3 a 4: či žiak vie rozložiť číslo a rozlíšiť NSD a NSN v slovnej úlohe',
       'úloha 5: či žiak zaraďuje čísla do najmenšej vhodnej množiny',
+      'úloha 6: či žiak vie výhodne počítať a pomenovať použité vlastnosti operácií',
       'úloha 7: či žiak správne určuje základ, časť a počet percent',
       'úloha 8: či žiak chápe, že zmena o p % sa počíta z aktuálnej ceny'
     ],
     partialUse: [
       'Prípravu spúšťaš v učiteľskej časti tlačidlom „Spustiť písomku“; žiak si ju samostatne otvoriť nemôže.',
-      'Je to samostatný záznam: ostrá písomka (1-u03-h037b) sa spúšťa osobitne.',
+      'Je to samostatný záznam: skrátená ostrá písomka (1-u03-h037s) aj plná písomka (1-u03-h037b) sa spúšťajú osobitne.',
       'Výsledky sa neukladajú na server. Priebeh sa zálohuje v prehliadači učiteľky; po hodine si prípadne stiahni CSV.'
     ]
   },
