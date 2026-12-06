@@ -69,11 +69,11 @@ module.exports = {
             { id: 's5', label: 'Je číslo 87 prvočíslo?', kind: 'choice', options: YESNO, points: 1 },
           ] },
         { id: 'u4', title: 'Úloha 4: Slovná úloha s NSD a NSN',
-          question: 'Učiteľ má 72 pier a 108 zošitov. Chce vytvoriť rovnaké balíčky tak, aby rozdal všetko a balíčkov bolo čo najviac. Električka A odchádza zo zastávky každých 12 minút, električka B každých 18 minút. O 6:00 odišli obe súčasne.',
+          question: '4a) Učiteľ má 72 pier a 108 zošitov. Chce vytvoriť rovnaké balíčky tak, aby rozdal všetko a balíčkov bolo čo najviac.\n\n4b) Električka A odchádza zo zastávky každých 12 minút, električka B každých 18 minút. O 6:00 odišli obe súčasne.',
           steps: [
-            { id: 's1', label: 'Aký najväčší počet balíčkov môže vytvoriť?', kind: 'number', points: 1 },
-            { id: 's2', label: 'Koľko pier bude v jednom balíčku?', kind: 'number', points: 1 },
-            { id: 's3', label: 'Za koľko minút od 6:00 odídu obe električky opäť súčasne?', kind: 'number', points: 1 },
+            { id: 's1', label: '4a) Aký najväčší počet balíčkov môže vytvoriť?', kind: 'number', points: 1 },
+            { id: 's2', label: '4a) Koľko pier bude v jednom balíčku?', kind: 'number', points: 1 },
+            { id: 's3', label: '4b) Za koľko minút od 6:00 odídu obe električky opäť súčasne?', kind: 'number', points: 1 },
           ] },
         { id: 'u5', title: 'Úloha 5: Číselné množiny', question: Q_SETS,
           steps: [
@@ -134,11 +134,11 @@ module.exports = {
             { id: 's5', label: 'Je číslo 89 prvočíslo?', kind: 'choice', options: YESNO, points: 1 },
           ] },
         { id: 'u4', title: 'Úloha 4: Slovná úloha s NSD a NSN',
-          question: 'Predavač má 63 jabĺk a 84 hrušiek. Chce vytvoriť rovnaké košíky tak, aby rozdal všetko a košíkov bolo čo najviac. Električka A odchádza zo zastávky každých 18 minút, električka B každých 24 minút. O 6:00 odišli obe súčasne.',
+          question: '4a) Predavač má 63 jabĺk a 84 hrušiek. Chce vytvoriť rovnaké košíky tak, aby rozdal všetko a košíkov bolo čo najviac.\n\n4b) Električka A odchádza zo zastávky každých 18 minút, električka B každých 24 minút. O 6:00 odišli obe súčasne.',
           steps: [
-            { id: 's1', label: 'Aký najväčší počet košíkov môže vytvoriť?', kind: 'number', points: 1 },
-            { id: 's2', label: 'Koľko jabĺk bude v jednom košíku?', kind: 'number', points: 1 },
-            { id: 's3', label: 'Za koľko minút od 6:00 odídu obe električky opäť súčasne?', kind: 'number', points: 1 },
+            { id: 's1', label: '4a) Aký najväčší počet košíkov môže vytvoriť?', kind: 'number', points: 1 },
+            { id: 's2', label: '4a) Koľko jabĺk bude v jednom košíku?', kind: 'number', points: 1 },
+            { id: 's3', label: '4b) Za koľko minút od 6:00 odídu obe električky opäť súčasne?', kind: 'number', points: 1 },
           ] },
         { id: 'u5', title: 'Úloha 5: Číselné množiny', question: Q_SETS,
           steps: [
