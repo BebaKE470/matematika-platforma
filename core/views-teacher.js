@@ -876,7 +876,7 @@
     const idsParam = () => { const p = pickedIds(); return p.length && p.length < allIds.length ? p.join(',') : '-'; };
     const pendingCode = MathLive.makeCode();
     const chosenCode = () => { const c = (($('#examCode') || {}).value || '').trim().toUpperCase(); return CODE_RE.test(c) ? c : ''; };
-    const openPrint = mode => window.open(`${location.origin}${location.pathname}#exam-print/${encodeURIComponent(id)}/${mode}/${idsParam()}/${encodeURIComponent(chosenCode())}`, '_blank');
+    const openPrint = mode => window.open(`${location.origin}${location.pathname}#exam-print/${encodeURIComponent(id)}/${mode}/${idsParam()}/${encodeURIComponent(chosenCode())}${qrPrintOn() ? '' : '/noqr'}`, '_blank');
     const groupKeys = Object.keys(exam.groups);
 
     app.innerHTML = `
@@ -910,6 +910,7 @@
           <button class="ghost" id="examPrintA">Tlač zadania ${Object.keys(exam.groups).length > 1 ? 'A' : ''}</button>
           ${exam.groups.B ? '<button class="ghost" id="examPrintB">Tlač zadania B</button>' : ''}
           <button class="ghost" id="examPrintKey">Tlač kľúča</button>
+          ${qrToggleHtml()}
           <button class="ghost" data-go="method/${m.id}">Metodická karta</button>
         </div>
       </div>
@@ -953,6 +954,7 @@
     $('#examPrintA').onclick = () => openPrint('A');
     if ($('#examPrintB')) $('#examPrintB').onclick = () => openPrint('B');
     $('#examPrintKey').onclick = () => openPrint('key');
+    wireQrToggle();
     $$('.exam-del').forEach(b => {
       b.onclick = () => {
         if (!confirm('Naozaj zmazať túto uloženú písomku aj s výsledkami žiakov? Ak si ich nestiahol/a do CSV, zaniknú.')) return;
@@ -1067,6 +1069,7 @@
           <button class="ghost" id="examPrintA">Tlač zadania ${Object.keys(exam.groups).length > 1 ? 'A' : ''}</button>
           ${exam.groups.B ? '<button class="ghost" id="examPrintB">Tlač zadania B</button>' : ''}
           <button class="ghost" id="examPrintKey">Tlač kľúča</button>
+          ${qrToggleHtml()}
         </div>
         <p class="muted small-note">Priebeh písomky sa zálohuje v tomto prehliadači. Export CSV obsahuje body, odpovede žiakov po krokoch aj počet opustení aplikácie.</p>
       </div>
@@ -1091,10 +1094,11 @@
     $('#examSaveWarn').hidden = saveOk;
     $('#examRunName').oninput = e => { sess.name = e.target.value.trim().slice(0, 80); persistSoon(); };
 
-    const openPrint = mode => window.open(`${location.origin}${location.pathname}#exam-print/${encodeURIComponent(id)}/${mode}/${sess.taskIds ? sess.taskIds.join(',') : '-'}/${encodeURIComponent(code)}`, '_blank');
+    const openPrint = mode => window.open(`${location.origin}${location.pathname}#exam-print/${encodeURIComponent(id)}/${mode}/${sess.taskIds ? sess.taskIds.join(',') : '-'}/${encodeURIComponent(code)}${qrPrintOn() ? '' : '/noqr'}`, '_blank');
     $('#examPrintA').onclick = () => openPrint('A');
     if ($('#examPrintB')) $('#examPrintB').onclick = () => openPrint('B');
     $('#examPrintKey').onclick = () => openPrint('key');
+    wireQrToggle();
 
     const updateStatus = () => {
       $('#examStatus').textContent = `Stav písomky: ${EXAM_STATUS[sess.status] || ''}.`;
@@ -1392,7 +1396,14 @@
 
   // Tlač zadania (skupina A / B / obe) alebo kľúča. Beží v nových kartách
   // otvorených z obrazovky písomky; potrebuje token učiteľky (kľúč je na serveri).
-  async function examPrint(id, mode, idsParam, code) {
+  // Voľba „tlačiť QR kód na zadanie“ (pamätá sa v prehliadači; predvolene zapnutá).
+  const qrPrintOn = () => { try { return localStorage.getItem('examPrintQr') !== '0'; } catch (e) { return true; } };
+  const qrPrintSet = on => { try { localStorage.setItem('examPrintQr', on ? '1' : '0'); } catch (e) { /* ignore */ } };
+  const qrToggleHtml = () => `<label class="inline-check"><input type="checkbox" id="examPrintQrOn" ${qrPrintOn() ? 'checked' : ''}> Tlačiť QR kód na zadanie</label>`;
+  const wireQrToggle = () => { const c = document.getElementById('examPrintQrOn'); if (c) c.onchange = () => qrPrintSet(c.checked); };
+
+  async function examPrint(id, mode, idsParam, code, noqr) {
+    const withQr = noqr !== 'noqr';
     code = CODE_RE.test(String(code || '').toUpperCase()) ? String(code).toUpperCase() : '';
     const m = id && MathPlatform.indexEntry(id);
     if (!m || m.kind !== 'exam') { window.MathApp.go('teacher'); return; }
@@ -1416,8 +1427,8 @@
           <div class="print-name-line"><span>Meno a priezvisko:</span><span class="print-blank-line"></span><span>Trieda:</span><span class="print-blank-line short"></span><span>Dátum:</span><span class="print-blank-line short"></span></div>
           <p class="muted">Maximum ${max} b${tasks.some(isBonus) ? ' + bonus' : ''}${exam.minutes ? ` · ${exam.minutes} min` : ''}. Postup píš do vyhradeného miesta pri úlohe.</p>
           ${code ? `<div class="exam-print-join">
-            <div id="printQr_${esc(g)}" class="exam-print-qr"></div>
-            <div><strong>Hneď na začiatku sa prihlás do online písomky:</strong> naskenuj QR kód alebo zadaj kód písomky <span class="exam-print-code">${esc(code)}</span>. Výsledky jednotlivých krokov zapisuj do aplikácie priebežne, počas riešenia, nie až na konci. Mobil ponechaj na lavici s otvorenou aplikáciou; učiteľka vidí, koľkokrát aplikáciu opustíš.</div>
+            ${withQr ? `<div id="printQr_${esc(g)}" class="exam-print-qr"></div>` : ''}
+            <div><strong>Hneď na začiatku sa prihlás do online písomky:</strong> ${withQr ? 'naskenuj QR kód alebo zadaj kód písomky' : 'zadaj kód písomky'} <span class="exam-print-code">${esc(code)}</span>. Výsledky jednotlivých krokov zapisuj do aplikácie priebežne, počas riešenia, nie až na konci. Mobil ponechaj na lavici s otvorenou aplikáciou; učiteľka vidí, koľkokrát aplikáciu opustíš.</div>
           </div>` : ''}
         </div>
         ${tasks.map(t => `<div class="print-task exam-print-task">
@@ -1458,7 +1469,7 @@
       <p class="notice bad no-print" id="printFitWarn" hidden></p>
       <p class="print-hint no-print">Tip: v dialógu tlače zruš začiarknutie „Hlavičky a päty“, aby sa na stranu nepridávala adresa a dátum.</p>
       <article class="print-sheet${mode === 'key' ? '' : ' exam-print-sheet'}">${body || '<p>Neznáma skupina.</p>'}</article>`;
-    if (code && mode !== 'key') {
+    if (code && withQr && mode !== 'key') {
       // Pri písomke s viac skupinami nesie QR kód aj skupinu z listu, takže žiak ju nevyberá.
       const multi = Object.keys(exam.groups).length > 1;
       groups.forEach(g => {

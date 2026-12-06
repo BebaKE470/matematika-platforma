@@ -190,3 +190,4 @@
    aby JS (fitExamPrint) zmeral rovnaké výšky ako pri tlači. */
 html.exam-print-mode { font-size: 14px; }
 .exam-print-sheet { width: 186mm; max-width: none; }
+.inline-check { display: inline-flex; align-items: center; gap: 6px; font-size: .9rem; cursor: pointer; }
