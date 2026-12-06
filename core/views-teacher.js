@@ -1426,9 +1426,9 @@
           <h1>${esc(exam.title)}</h1>
           <div class="print-name-line"><span>Meno a priezvisko:</span><span class="print-blank-line"></span><span>Trieda:</span><span class="print-blank-line short"></span><span>Dátum:</span><span class="print-blank-line short"></span></div>
           <p class="muted">Maximum ${max} b${tasks.some(isBonus) ? ' + bonus' : ''}${exam.minutes ? ` · ${exam.minutes} min` : ''}. Postup píš do vyhradeného miesta pri úlohe.</p>
-          ${code ? `<div class="exam-print-join">
-            ${withQr ? `<div id="printQr_${esc(g)}" class="exam-print-qr"></div>` : ''}
-            <div><strong>Hneď na začiatku sa prihlás do online písomky:</strong> ${withQr ? 'naskenuj QR kód alebo zadaj kód písomky' : 'zadaj kód písomky'} <span class="exam-print-code">${esc(code)}</span>. Výsledky jednotlivých krokov zapisuj do aplikácie priebežne, počas riešenia, nie až na konci. Mobil ponechaj na lavici s otvorenou aplikáciou; učiteľka vidí, koľkokrát aplikáciu opustíš.</div>
+          ${code && withQr ? `<div class="exam-print-join">
+            <div id="printQr_${esc(g)}" class="exam-print-qr"></div>
+            <div><strong>Hneď na začiatku sa prihlás do online písomky:</strong> naskenuj QR kód alebo zadaj kód písomky <span class="exam-print-code">${esc(code)}</span>. Výsledky jednotlivých krokov zapisuj do aplikácie priebežne, počas riešenia, nie až na konci. Mobil ponechaj na lavici s otvorenou aplikáciou; učiteľka vidí, koľkokrát aplikáciu opustíš.</div>
           </div>` : ''}
         </div>
         ${tasks.map(t => `<div class="print-task exam-print-task">
