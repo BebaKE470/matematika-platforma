@@ -1,4 +1,5 @@
 /zdrojove-materialy/
+/materialy-na-tlac/
 .env
 .env.local
 .env*.local
