@@ -1818,7 +1818,7 @@
   {
     id: '3-u02-h023', year: 3, unit: "Planimetria", unitOrder: 2,
     topic: "Obvod a obsah trojuholníka", lesson: 'Hodina 23', lessonOrder: 23,
-    time: '20–25 min', status: 'ready',
+    time: '25–30 min', status: 'ready',
     type: 'Pripomenutie vzorcov → cvičenie v štýle písomky → hľadanie chyby → úloha na papieri → zbierka',
     skills: ["planimetria", "modelovanie", "matematická komunikácia"],
     file: "modules/3-rocnik/planimetria/23-obvod-a-obsah-trojuholnika.js"
@@ -1890,7 +1890,7 @@
   {
     id: '3-u02-h032', year: 3, unit: "Planimetria", unitOrder: 2,
     topic: "Obvod a obsah kosodĺžnika", lesson: 'Hodina 32', lessonOrder: 32,
-    time: '20–25 min', status: 'ready',
+    time: '33–40 min', status: 'ready',
     type: 'Zhrnutie vzorcov → cvičenie v štýle písomky → úloha na papieri → zbierka',
     skills: ["planimetria", "modelovanie", "matematická komunikácia"],
     file: "modules/3-rocnik/planimetria/32-obvod-a-obsah-kosodlznika.js"

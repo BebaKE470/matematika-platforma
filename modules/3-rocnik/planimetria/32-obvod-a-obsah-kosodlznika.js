@@ -18,7 +18,9 @@ MathPlatform.registerModule({
       "Modul je zameraný na obsah písomky (vzorce, vlastnosti útvarov, viackrokové výpočty s Pytagorovou vetou, slovná úloha s jednotkami); digitálna časť je skrátená na približne 20–25 minút.",
       "opísať vlastnosti kosodĺžnika a odlíšiť ho od obdĺžnika (uhly, uhlopriečky, výška)",
       "vypočítať obvod o = 2(a + b)",
-      "odvodiť a použiť obsah S = a·vₐ = b·v_b; vysvetliť, prečo nie S = a·b"
+      "odvodiť a použiť obsah S = a·vₐ = b·v_b; vysvetliť, prečo nie S = a·b",
+      "vypočítať výšku a obsah z uhla (vₐ = b·sin α, S = a·b·sin α) a uhol z obsahu",
+      "rozšírenie: uhlopriečky kosínusovou vetou, obsah S = ½·e·f·sin φ"
     ],
     "competencies": [
       "prepájať obrázok (výška, uhol) so vzorcom a so slovným zadaním",
@@ -27,7 +29,7 @@ MathPlatform.registerModule({
       "zvoliť vzorec podľa zadaných údajov a uviesť správne jednotky"
     ],
     "enrichment": [
-      "Obsah cez sínus S = a·b·sin α sa v skrátenom module nepoužíva (nie je v písomke); možno ho zaradiť ako obohatenie.",
+      "Obsah cez sínus S = a·b·sin α a uhlopriečky (kosínusová veta) sú zaradené ako samostatná časť modulu; v skrátenom variante (písomka) ich možno vynechať.",
       "Dve výšky toho istého kosodĺžnika: dlhšej strane prislúcha kratšia výška (súčin je stály).",
       "Návrh maturitného štandardu je použitý iba ako obohatenie: modelovanie, presný matematický jazyk a argumentácia („prečo nie S = a·b“)."
     ],
@@ -35,14 +37,17 @@ MathPlatform.registerModule({
       "0–3 min: úvod a zhrnutie vlastností a vzorcov (explain)",
       "3–10 min: triedenie tvrdení a priradenie vzorca (zameranie na písomku)",
       "10–18 min: obsah, obvod, dve výšky; porovnanie kosodĺžnika a obdĺžnika; nájdi chybu",
-      "18–30 min: samostatná úloha na papieri (bez mobilu)",
+      "18–26 min: výška, obsah a uhlopriečky cez uhol (sínus, kosínusová veta)",
+      "26–38 min: samostatná úloha na papieri (bez mobilu)",
       "zbierka podľa úrovní ako domáca úloha alebo na ďalšiu hodinu"
     ],
     "diagnostics": [
       "Žiak násobí dve susedné strany (S = a·b) namiesto strany a výšky.",
       "Žiak dosadí do obsahu výšku od inej strany než je dosadená strana.",
       "Zámena o = 4a (kosoštvorec) a o = 2(a + b) (kosodĺžnik).",
-      "Chyba pri vyjadrení výšky: delí obsah nesprávnou stranou alebo násobí."
+      "Chyba pri vyjadrení výšky: delí obsah nesprávnou stranou alebo násobí.",
+      "Žiak píše S = ½·a·b·sin α (vzorec trojuholníka) alebo S = a·b·cos α.",
+      "Žiak pri tupom uhle nepoužije sin (180° − α) = sin α alebo pomýli, ktorá uhlopriečka patrí k ostrému uhlu."
     ],
     "partialUse": [
       "Na krátku hodinu stačí zhrnutie, triedenie tvrdení a priradenie vzorca; zbierka ide ako domáca úloha.",
@@ -52,8 +57,8 @@ MathPlatform.registerModule({
   "student": {
     "title": "Obvod a obsah kosodĺžnika",
     "subtitle": "Obrázok → vzorec → výpočet → vysvetlenie",
-    "intro": "Zistíš, prečo sa obsah kosodĺžnika nepočíta ako súčin strán, ale cez výšku, a ako sa výška dá nájsť aj z uhla.",
-    "estimatedTime": "28–35 min",
+    "intro": "Zistíš, prečo sa obsah kosodĺžnika nepočíta ako súčin strán, ale cez výšku, a ako sa výška, obsah aj uhlopriečky dajú nájsť z uhla.",
+    "estimatedTime": "33–40 min",
     "activities": [
       {
         "id": "topic-intro",
@@ -61,6 +66,8 @@ MathPlatform.registerModule({
         "goals": [
           "vlastnosti kosodĺžnika (odlíšenie od obdĺžnika)",
           "obvod o = 2(a + b) a obsah S = a·vₐ = b·v_b",
+          "obsah a výška z uhla: S = a·b·sin α, vₐ = b·sin α",
+          "uhlopriečky kosínusovou vetou a obsah S = ½·e·f·sin φ",
           "chýbajúca výška alebo strana z obsahu"
         ]
       },
@@ -232,6 +239,119 @@ MathPlatform.registerModule({
         "hint": "Ktorý z údajov je kolmý na stranu a?"
       },
       {
+        "id": "sin-par",
+        "type": "explain",
+        "phase": "NOVÝ POJEM",
+        "title": "Výška a obsah kosodĺžnika cez uhol",
+        "html": "<p>Keď výšku nepoznáme, ale poznáme uhol α medzi stranami a a b, vypočítame ju sínusom. Výška vₐ s časťou strany b tvorí pravouhlý trojuholník s preponou b, a preto <span class=\"hl\">vₐ = b · sin α</span>. Dosadením do S = a · vₐ:</p>\n<div class=\"formula\"><span class=\"mini-label\">OBSAH CEZ SÍNUS</span>S = a · b · sin α<span class=\"formula-note\">α je uhol medzi stranami a, b. Zároveň v_b = a · sin α. Pre obdĺžnik (α = 90°) vyjde S = a·b.</span></div>\n<div class=\"example\"><span class=\"mini-label\">PRÍKLAD</span><p>a = 10 cm, b = 6 cm, α = 30°: vₐ = 6 · sin 30° = <strong>3 cm</strong>, S = 10 · 6 · ½ = <strong>30 cm²</strong>.</p></div>\n<div class=\"warning\"><strong>Pozor:</strong> susedné uhly kosodĺžnika majú súčet 180° a sin α = sin (180° − α), takže pre ostrý aj tupý uhol vyjde ten istý obsah. Bez sínusu (S = a·b) by si dostal obsah obdĺžnika, ktorý je väčší.</div>",
+        "remember": "S = a · b · sin α (α medzi stranami), vₐ = b · sin α. Susedné uhly dávajú ten istý sínus."
+      },
+      {
+        "id": "n-sinS",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "obsah cez sínus",
+        "title": "Obsah zo strán a uhla",
+        "prompt": "Kosodĺžnik má strany a = 12 cm, b = 5 cm a uhol α = 30° medzi nimi. Aký je jeho obsah v cm²?",
+        "validate": "exact",
+        "answer": 30,
+        "success": "S = 12 · 5 · sin 30° = 60 · ½ = 30 cm².",
+        "hint": "S = a·b·sin α; sin 30° = ½.",
+        "reveal": "Správne je 30: 12 · 5 · ½ = 30."
+      },
+      {
+        "id": "n-sinV",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "výška cez sínus",
+        "title": "Výška z uhla",
+        "prompt": "Kosodĺžnik má stranu b = 14 cm a uhol α = 30° pri vrchole A. Aká je výška vₐ na stranu a v cm?",
+        "validate": "exact",
+        "answer": 7,
+        "success": "vₐ = b · sin α = 14 · ½ = 7 cm.",
+        "hint": "Výška je odvesna pravouhlého trojuholníka s preponou b a uhlom α.",
+        "reveal": "Správne je 7: 14 · ½ = 7."
+      },
+      {
+        "id": "c-sinS",
+        "type": "choice",
+        "phase": "OVER SI",
+        "skill": "obsah cez sínus",
+        "question": "Kosodĺžnik má strany 10 cm a 6 cm a ostrý uhol 30° medzi nimi. Aký je jeho obsah?",
+        "options": [
+          "60 cm²",
+          "15 cm²",
+          "30√3 cm²",
+          "30 cm²"
+        ],
+        "answer": 3,
+        "correct": "Správne: S = 10 · 6 · sin 30° = 60 · ½ = 30 cm². 60 vznikne, keď sínus zabudneš; 15 je obsah trojuholníka (polovica); 30√3 vznikne, keď použiješ sin 60° alebo cos 30°.",
+        "hint": "S = a · b · sin α. Čo je sin 30°?"
+      },
+      {
+        "id": "n-alpha",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "uhol z obsahu",
+        "title": "Tupý uhol z obsahu",
+        "prompt": "Kosodĺžnik má strany 12 cm a 10 cm a obsah 60 cm². Aký veľký je jeho tupý uhol (v stupňoch)?",
+        "validate": "exact",
+        "answer": 150,
+        "success": "60 = 12 · 10 · sin α, sin α = ½, ostrý uhol je 30°. Susedný (tupý) uhol je 180° − 30° = 150°.",
+        "hint": "Najprv vypočítaj sin α z obsahu, potom nájdi ostrý uhol a jeho doplnok do 180°.",
+        "reveal": "Správne je 150: α = 30° a 180° − 30° = 150°."
+      },
+      {
+        "id": "err-sin",
+        "type": "choice",
+        "phase": "NÁJDI CHYBU",
+        "skill": "chyby v obsahu",
+        "question": "Kosodĺžnik má strany a = 8 cm, b = 5 cm a uhol α = 60°. Žiak napísal S = ½ · 8 · 5 · sin 60° = 10√3 cm². Aká je jeho chyba?",
+        "options": [
+          "Mal použiť cos 60° namiesto sin 60°.",
+          "Nič, výsledok je správny.",
+          "Použil vzorec pre trojuholník: pri kosodĺžniku sa ½ nepíše, S = 8 · 5 · sin 60° = 20√3 cm².",
+          "Uhol 60° musí zmeniť na 120°."
+        ],
+        "answer": 2,
+        "correct": "Polovica patrí do obsahu trojuholníka. Kosodĺžnik sa skladá z dvoch zhodných trojuholníkov, takže jeho obsah je dvojnásobný. (Uhol 120° by dal ten istý sínus.)",
+        "hint": "Z koľkých rovnakých trojuholníkov sa kosodĺžnik skladá a ktorý vzorec patrí jednému z nich?"
+      },
+      {
+        "id": "diag",
+        "type": "explain",
+        "phase": "ROZŠÍRENIE",
+        "title": "Uhlopriečky a obsah z uhlopriečok",
+        "html": "<p>Uhlopriečky vypočítame <span class=\"hl\">kosínusovou vetou</span> v trojuholníkoch ABD a ABC. Uhol pri vrchole A je α, pri vrchole B je 180° − α a cos (180° − α) = −cos α. Preto:</p>\n<div class=\"formula\"><span class=\"mini-label\">UHLOPRIEČKY</span>e² = a² + b² − 2ab · cos α &nbsp;&nbsp; f² = a² + b² + 2ab · cos α<span class=\"formula-note\">e je uhlopriečka BD (oproti uhlu α), f je uhlopriečka AC. Pri ostrom α je e kratšia, f dlhšia.</span></div>\n<div class=\"example\"><span class=\"mini-label\">PRÍKLAD</span><p>a = 8 cm, b = 5 cm, α = 60°: e² = 64 + 25 − 80 · ½ = 49, e = <strong>7 cm</strong>. f² = 64 + 25 + 40 = 129, f = <strong>√129 cm</strong> ≈ 11,4 cm.</p></div>\n<p>Ak poznáme uhlopriečky e, f a uhol φ, ktorý zvierajú, uhlopriečky rozdelia kosodĺžnik na štyri trojuholníky s obsahom ½ · (e/2) · (f/2) · sin φ každý. Spolu:</p>\n<div class=\"formula\"><span class=\"mini-label\">OBSAH Z UHLOPRIEČOK</span>S = ½ · e · f · sin φ<span class=\"formula-note\">Pri φ = 90° (kosoštvorec) vyjde známe S = e·f/2.</span></div>\n<div class=\"example\"><span class=\"mini-label\">PRÍKLAD</span><p>e = 10 cm, f = 14 cm, φ = 30°: S = ½ · 10 · 14 · ½ = <strong>35 cm²</strong>.</p></div>",
+        "remember": "Uhlopriečky: e² = a² + b² − 2ab·cos α, f² = a² + b² + 2ab·cos α. Obsah: S = ½·e·f·sin φ."
+      },
+      {
+        "id": "n-diagE",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "uhlopriečka",
+        "title": "Kratšia uhlopriečka",
+        "prompt": "Kosodĺžnik má strany a = 8 cm, b = 5 cm a uhol α = 60°. Aká dlhá je jeho kratšia uhlopriečka v cm?",
+        "validate": "exact",
+        "answer": 7,
+        "success": "e² = 64 + 25 − 2 · 8 · 5 · ½ = 49, e = 7 cm.",
+        "hint": "Kratšia uhlopriečka leží oproti ostrému uhlu: e² = a² + b² − 2ab·cos α; cos 60° = ½.",
+        "reveal": "Správne je 7: e² = 64 + 25 − 40 = 49."
+      },
+      {
+        "id": "n-diagS",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "obsah z uhlopriečok",
+        "title": "Obsah z uhlopriečok",
+        "prompt": "Uhlopriečky kosodĺžnika majú 12 cm a 10 cm a zvierajú uhol 30°. Aký je jeho obsah v cm²?",
+        "validate": "exact",
+        "answer": 30,
+        "success": "S = ½ · 12 · 10 · sin 30° = 60 · ½ = 30 cm².",
+        "hint": "S = ½ · e · f · sin φ.",
+        "reveal": "Správne je 30: ½ · 12 · 10 · ½ = 30."
+      },
+      {
         "id": "work",
         "type": "notebook",
         "phase": "BEZ MOBILU",
@@ -282,9 +402,34 @@ MathPlatform.registerModule({
             "answer": "S = 10·4 = <strong>40 cm²</strong>; v_b = 40 : 8 = <strong>5 cm</strong>"
           },
           {
+            "level": "rozsirenie",
+            "html": "Kosodĺžnik má strany a = 9 cm, b = 6 cm a uhol α = 30°. Vypočítaj obsah a obe výšky.",
+            "answer": "S = 9 · 6 · ½ = <strong>27 cm²</strong>; vₐ = 6 · ½ = <strong>3 cm</strong>; v_b = 9 · ½ = <strong>4,5 cm</strong>. Kontrola: 9 · 3 = 6 · 4,5 = 27."
+          },
+          {
+            "level": "rozsirenie",
+            "html": "Kosodĺžnik má strany 12 cm a 7 cm a tupý uhol 150°. Vypočítaj jeho obsah.",
+            "answer": "sin 150° = sin 30° = ½, S = 12 · 7 · ½ = <strong>42 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "html": "Kosodĺžnik má strany 5 cm a 3 cm a tupý uhol 120°. Vypočítaj obe uhlopriečky (cos 120° = −½).",
+            "answer": "Uhlopriečka oproti tupému uhlu: 25 + 9 + 15 = 49, <strong>7 cm</strong>. Druhá: 25 + 9 − 15 = 19, <strong>√19 cm</strong> ≈ 4,4 cm."
+          },
+          {
             "level": "bonus",
             "html": "Obsah kosodĺžnika je 96 cm², výšky sú vₐ = 6 cm a v_b = 8 cm. Vypočítaj obvod.",
             "answer": "a = 96 : 6 = 16 cm; b = 96 : 8 = 12 cm; o = 2·(16 + 12) = <strong>56 cm</strong>"
+          },
+          {
+            "level": "bonus",
+            "html": "Uhlopriečky kosodĺžnika majú 6 cm a 10 cm a zvierajú uhol 60°. Vypočítaj jeho obsah (sin 60° = √3/2).",
+            "answer": "S = ½ · 6 · 10 · √3/2 = <strong>15√3 cm²</strong> ≈ 26 cm²."
+          },
+          {
+            "level": "bonus",
+            "html": "Kosodĺžnik má strany 10 cm a 6 cm a obsah 30√3 cm². Aké sú veľkosti jeho uhlov?",
+            "answer": "sin α = 30√3 / 60 = √3/2, teda <strong>α = 60°</strong> a susedný uhol <strong>β = 120°</strong>."
           }
         ]
       },
@@ -298,7 +443,9 @@ MathPlatform.registerModule({
           "viem opísať vlastnosti kosodĺžnika a odlíšiť ho od obdĺžnika",
           "viem vypočítať obvod kosodĺžnika",
           "viem vypočítať obsah zo strany a príslušnej výšky",
-          "viem použiť dve výšky a vzorec S = a·b·sin α"
+          "viem použiť dve výšky z obsahu",
+          "viem vypočítať výšku a obsah z uhla (S = a·b·sin α)",
+          "viem vypočítať uhlopriečky a obsah z uhlopriečok"
         ]
       }
     ]
@@ -339,6 +486,13 @@ MathPlatform.registerModule({
         "space": 5,
         "html": "Kosodĺžnik má strany 24 cm a 5 cm a uhol 30° (sin 30° = ½). Vypočítaj obsah a výšku na stranu 24 cm.",
         "answer": "vₐ = 5·½ = 2,5 cm; S = 24·2,5 = 60 cm²"
+      },
+      {
+        "id": "w7",
+        "level": "rozsirenie",
+        "space": 5,
+        "html": "Kosodĺžnik má strany 5 cm a 3 cm a uhol 120° medzi nimi. Vypočítaj jeho obsah (sin 120° = √3/2) a dlhšiu uhlopriečku (cos 120° = −½).",
+        "answer": "S = 5 · 3 · √3/2 = 15√3/2 cm² ≈ 13 cm²; dlhšia uhlopriečka: u² = 25 + 9 + 15 = 49, u = 7 cm."
       },
       {
         "id": "w6",

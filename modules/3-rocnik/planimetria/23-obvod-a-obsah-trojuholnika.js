@@ -19,6 +19,7 @@ MathPlatform.registerModule({
       "modul je zameraný na obsah písomky (digitálna časť približne 20–25 min)",
       "vypočítať obvod trojuholníka a rozlíšiť obvod od obsahu vrátane jednotiek",
       "použiť S = a·v/2 s ľubovoľnou stranou a jej výškou, aj z obsahu dopočítať výšku",
+      "vypočítať obsah z dvoch strán a uhla medzi nimi (S = ½ab·sin γ), výšku v_a = b·sin γ a uhol z obsahu; rozlíšiť ostrý a tupý uhol (sin 150° = sin 30°)",
       "počítať obsah pravouhlého, rovnoramenného a rovnostranného trojuholníka"
     ],
     "competencies": [
@@ -30,19 +31,20 @@ MathPlatform.registerModule({
     "enrichment": [
       "Návrh maturitného štandardu je použitý iba ako obohatenie: reprezentácie, modelovanie, presný matematický jazyk a argumentácia.",
       "Odvodenie r = S/s z troch pomocných trojuholníkov.",
-      "Bonus: R = abc/(4S) zo sínusovej vety a výška z Herónovho obsahu."
+      "Bonus: R = abc/(4S) zo sínusovej vety (S = ½ab·sin γ, 2R = c/sin γ) a výška z Herónovho obsahu."
     ],
     "flow": [
       "0–5 min: obvod a obsah, jednotky; odvodenie S = a·v/2 z obdĺžnika",
       "5–10 min: spoločné príklady (strana a výška, výška z obsahu)",
-      "10–25 min: platforma: pravouhlý, rovnoramenný, rovnostranný trojuholník, hľadanie chyby",
+      "10–25 min: platforma: pravouhlý, rovnoramenný, rovnostranný trojuholník, obsah cez sínus, hľadanie chyby",
       "25–40 min: úloha BEZ MOBILU a zbierka podľa úrovne",
       "40–45 min: rozbor chýb podľa živých výsledkov"
     ],
     "diagnostics": [
       "zabúda na ½ alebo spáruje stranu s cudzou výškou",
       "zamieňa obvod a obsah, píše cm namiesto cm²",
-      "pri tupouhlom trojuholníku nevie, kam padne výška"
+      "pri tupouhlom trojuholníku nevie, kam padne výška",
+      "dosadí uhol, ktorý nie je medzi dosadenými stranami; zabúda na ½; pri tupom uhle sa pýta, „kam padne výška“ a sin 150° nevie previesť na sin 30°"
     ],
     "partialUse": [
       "mobil nenahrádza ručné počítanie; náčrty a postupy sa píšu do zošita",
@@ -52,8 +54,8 @@ MathPlatform.registerModule({
   "student": {
     "title": "Obvod a obsah trojuholníka",
     "subtitle": "Obvod · S = a·v/2 · pravouhlý, rovnoramenný, rovnostranný · Herónov vzorec · sínus",
-    "intro": "Zameriavame sa na to, čo bude v písomke: obvod a obsah trojuholníka, viackrokové výpočty s Pytagorovou vetou a jednotky.",
-    "estimatedTime": "20–25 min",
+    "intro": "Zameriavame sa na to, čo bude v písomke: obvod a obsah trojuholníka, viackrokové výpočty s Pytagorovou vetou a jednotky. Pridáva sa obsah cez sínus, keď poznáme dve strany a uhol medzi nimi.",
+    "estimatedTime": "25–30 min",
     "activities": [
       {
         "id": "topic-intro",
@@ -62,6 +64,7 @@ MathPlatform.registerModule({
           "vypočítať obvod a obsah trojuholníka a rozlíšiť jednotky",
           "použiť S = a · v / 2 a dopočítať výšku z obsahu",
           "pravouhlý a rovnoramenný trojuholník: dopočítať stranu či výšku Pytagorovou vetou a potom obvod a obsah",
+          "obsah z dvoch strán a uhla medzi nimi: S = ½·a·b·sin γ, výška v_a = b·sin γ, aj pre tupý uhol",
           "modul je zameraný na obsah písomky"
         ]
       },
@@ -174,6 +177,98 @@ MathPlatform.registerModule({
         "reveal": "Správne je 48: v = 6 cm, S = 16 · 6 : 2 = 48."
       },
       {
+        "id": "sin-area",
+        "type": "explain",
+        "phase": "NOVÝ POJEM",
+        "title": "Obsah z dvoch strán a uhla medzi nimi",
+        "html": "<p>Keď poznáme dve strany a uhol <em>medzi nimi</em>, výšku nemusíme merať: vypočítame ju sínusom. V pravouhlom trojuholníku s preponou b je výška na stranu a protiľahlou odvesnou k uhlu γ, teda <span class=\"hl\">v<sub>a</sub> = b · sin γ</span>. Dosadením do S = a · v<sub>a</sub> / 2 dostaneme:</p>\n<div class=\"formula\"><span class=\"mini-label\">OBSAH CEZ SÍNUS</span>S = ½ · a · b · sin γ<span class=\"formula-note\">Uhol γ leží medzi stranami a, b. Cyklicky: S = ½·b·c·sin α = ½·a·c·sin β.</span></div>\n<div class=\"example\"><span class=\"mini-label\">PRÍKLAD 1 · ostrý uhol</span><p>a = 8 cm, b = 5 cm, γ = 30°: S = ½ · 8 · 5 · sin 30° = ½ · 40 · ½ = <strong>10 cm²</strong>.</p></div>\n<div class=\"example\"><span class=\"mini-label\">PRÍKLAD 2 · tupý uhol</span><p>a = 6 cm, b = 10 cm, γ = 150°: sin 150° = sin 30° = ½, takže S = ½ · 6 · 10 · ½ = <strong>15 cm²</strong>. Výška padá mimo trojuholníka, no vzorec platí rovnako, lebo sin (180° − γ) = sin γ.</p></div>\n<p>Skúška so známymi prípadmi: pri γ = 90° je sin γ = 1 a vyjde S = ab/2 (pravouhlý trojuholník). Pri rovnostrannom trojuholníku (γ = 60°) vyjde S = ½ · a² · (√3/2) = a²√3/4, teda rovnaký vzorec ako predtým.</p>\n<div class=\"warning\"><strong>Pozor:</strong> uhol musí ležať medzi dvoma stranami, ktoré do vzorca dosadzuješ. Uhol pri vrchole A je medzi stranami b a c, nie medzi a a b.</div>",
+        "remember": "S = ½ · (strana) · (strana) · sin (uhol medzi nimi). Pre tupý uhol platí sin (180° − γ) = sin γ."
+      },
+      {
+        "id": "n-sin1",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "obsah cez sínus",
+        "title": "Obsah zo strán a uhla",
+        "prompt": "Trojuholník má strany a = 10 cm, b = 8 cm a uhol medzi nimi γ = 30°. Aký je jeho obsah v cm²?",
+        "validate": "exact",
+        "answer": 20,
+        "success": "S = ½ · 10 · 8 · sin 30° = ½ · 80 · ½ = 20 cm².",
+        "hint": "Dosaď do S = ½·a·b·sin γ; sin 30° = ½.",
+        "reveal": "Správne je 20: ½ · 10 · 8 · ½ = 20."
+      },
+      {
+        "id": "c-sin2",
+        "type": "choice",
+        "phase": "OVER SI",
+        "skill": "uhol medzi stranami",
+        "question": "Trojuholník ABC má strany b = 6 cm, c = 9 cm a uhol α = 40° pri vrchole A (medzi stranami b a c). Ktorý zápis dáva jeho obsah?",
+        "options": [
+          "6 · 9 · sin 40°",
+          "½ · 6 · 9 · cos 40°",
+          "½ · 6 · 9 · sin 40°",
+          "½ · 6 · 9 · sin 80°"
+        ],
+        "answer": 2,
+        "correct": "Správne: uhol 40° leží medzi stranami 6 a 9, preto S = ½ · 6 · 9 · sin 40°. Bez ½ by to bol obsah rovnobežníka, cos 40° je iná hodnota a sin 80° patrí k inému uhlu.",
+        "hint": "Medzi ktorými stranami leží uhol α a ktorá goniometrická funkcia sa vo vzorci používa?"
+      },
+      {
+        "id": "n-sin3",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "tupý uhol",
+        "title": "Tupý uhol",
+        "prompt": "Trojuholník má strany 6 cm a 10 cm a uhol medzi nimi 150°. Aký je jeho obsah v cm²?",
+        "validate": "exact",
+        "answer": 15,
+        "success": "sin 150° = sin 30° = ½, S = ½ · 6 · 10 · ½ = 15 cm².",
+        "hint": "sin (180° − γ) = sin γ, teda sin 150° = sin 30°.",
+        "reveal": "Správne je 15: ½ · 6 · 10 · ½ = 15."
+      },
+      {
+        "id": "n-sin4",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "výška cez sínus",
+        "title": "Výška z uhla",
+        "prompt": "V trojuholníku ABC je b = 10 cm a uhol γ = 30° pri vrchole C. Aká dlhá je výška na stranu a v cm?",
+        "validate": "exact",
+        "answer": 5,
+        "success": "v_a = b · sin γ = 10 · sin 30° = 10 · ½ = 5 cm.",
+        "hint": "Výška na stranu a je odvesna pravouhlého trojuholníka s preponou b a uhlom γ.",
+        "reveal": "Správne je 5: 10 · ½ = 5."
+      },
+      {
+        "id": "n-sin5",
+        "type": "numberInput",
+        "phase": "OVER SI",
+        "skill": "uhol z obsahu",
+        "title": "Uhol z obsahu",
+        "prompt": "Trojuholník má strany 8 cm a 5 cm a obsah 10 cm². Aký veľký je ostrý uhol (v stupňoch) medzi danými stranami?",
+        "validate": "exact",
+        "answer": 30,
+        "success": "10 = ½ · 8 · 5 · sin γ = 20 · sin γ, teda sin γ = ½ a ostrý uhol je 30°. (Tupý by bol 150°.)",
+        "hint": "Dosaď do S = ½·a·b·sin γ a vypočítaj sin γ.",
+        "reveal": "Správne je 30: sin γ = 10 : 20 = ½."
+      },
+      {
+        "id": "hunt-sin",
+        "type": "choice",
+        "phase": "NÁJDI CHYBU",
+        "skill": "hľadanie chyby",
+        "question": "Trojuholník ABC má strany a = 9 cm, c = 4 cm a uhol α = 60° pri vrchole A. Žiak napísal S = ½ · 9 · 4 · sin 60°. Čo je na tom zle?",
+        "options": [
+          "Chýba delenie dvoma.",
+          "Uhol α nie je medzi stranami a a c, vzorec sa tu takto použiť nedá.",
+          "Mal použiť cos 60° namiesto sin 60°.",
+          "Nič, zápis je správny."
+        ],
+        "answer": 1,
+        "correct": "Správne: uhol α leží pri vrchole A, teda medzi stranami b a c. Strana a je mu protiľahlá. Do vzorca by patrili strany b a c, alebo by sa najprv musel dopočítať iný uhol.",
+        "hint": "Pri ktorom vrchole je uhol α a ktoré dve strany z neho vychádzajú?"
+      },
+      {
         "id": "hunt3",
         "type": "choice",
         "phase": "NÁJDI CHYBU",
@@ -240,9 +335,39 @@ MathPlatform.registerModule({
             "answer": "24² + 18² = 576 + 324 = 900 = 30², pravouhlý. S = 24 · 18 / 2 = <strong>216 m²</strong>. Obvod 72 m, cena 72 · 12 = <strong>864 €</strong>."
           },
           {
+            "level": "rozsirenie",
+            "text": "Dve strany trojuholníka majú 9 cm a 14 cm a zvierajú uhol 30°. Vypočítaj obsah.",
+            "answer": "S = ½ · 9 · 14 · sin 30° = ½ · 126 · ½ = <strong>31,5 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Rovnoramenný trojuholník má ramená 12 cm a uhol medzi nimi 150°. Vypočítaj jeho obsah.",
+            "answer": "S = ½ · 12 · 12 · sin 150° = ½ · 144 · ½ = <strong>36 cm²</strong>."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Trojuholník so stranami 10 cm a 12 cm a uhlom 120° medzi nimi: vypočítaj obsah presne (sin 120° = √3/2).",
+            "answer": "S = ½ · 10 · 12 · √3/2 = <strong>30√3 cm²</strong> ≈ 52 cm²."
+          },
+          {
+            "level": "rozsirenie",
+            "text": "Trojuholník so stranami 8 cm a 12 cm má obsah 24 cm². Aké veľké môžu byť uhly medzi týmito stranami? (Pozor na dve možnosti.)",
+            "answer": "24 = ½ · 8 · 12 · sin γ = 48 · sin γ, sin γ = ½. <strong>γ = 30° alebo γ = 150°</strong>."
+          },
+          {
             "level": "bonus",
             "text": "Obsah rovnostranného trojuholníka je 36√3 cm². Aký je jeho obvod?",
             "answer": "a²√3 / 4 = 36√3 ⇒ a² = 144 ⇒ a = 12 cm. o = 3 · 12 = <strong>36 cm</strong>."
+          },
+          {
+            "level": "bonus",
+            "text": "Dve strany trojuholníka majú 7 cm a 8 cm a zvierajú uhol 60°. Vypočítaj jeho obsah a dĺžku tretej strany (kosínusová veta).",
+            "answer": "S = ½ · 7 · 8 · √3/2 = <strong>14√3 cm²</strong>. c² = 49 + 64 − 2 · 7 · 8 · ½ = 57, c = <strong>√57 cm</strong> ≈ 7,55 cm."
+          },
+          {
+            "level": "bonus",
+            "text": "Trojuholník má strany 13 cm, 14 cm a 15 cm a obsah 84 cm². Pomocou S = ½·a·b·sin γ vypočítaj sin γ pre uhol medzi stranami 13 cm a 14 cm a potom pomocou sínusovej vety polomer R opísanej kružnice.",
+            "answer": "sin γ = 2 · 84 / (13 · 14) = 12/13. Protiľahlá strana je 15: 15 / sin γ = 2R, R = 15 · 13 / 24 = <strong>65/8 cm</strong> ≈ 8,1 cm."
           }
         ]
       },
@@ -256,7 +381,8 @@ MathPlatform.registerModule({
           "obvod a obsah — rozdiel a jednotky",
           "S = a · v / 2 a výška z obsahu",
           "pravouhlý trojuholník",
-          "rovnoramenný a rovnostranný trojuholník"
+          "rovnoramenný a rovnostranný trojuholník",
+          "obsah cez sínus S = ½·a·b·sin γ"
         ]
       }
     ]
@@ -306,11 +432,25 @@ MathPlatform.registerModule({
         "answer": "S = ½ · 12 · 7 · ½ = 21 cm²."
       },
       {
+        "id": "w8",
+        "level": "rozsirenie",
+        "space": 4,
+        "text": "Trojuholník má strany 10 cm a 8 cm a uhol 120° medzi nimi. Vypočítaj obsah presne (sin 120° = √3/2).",
+        "answer": "S = ½ · 10 · 8 · √3/2 = 20√3 cm² ≈ 34,6 cm²."
+      },
+      {
         "id": "w7",
         "level": "bonus",
         "space": 5,
         "text": "Rovnostranný trojuholník má obsah 16√3 cm². Vypočítaj jeho stranu, výšku (presne) a obvod.",
         "answer": "a² = 64, a = 8 cm; v = a√3 / 2 = 4√3 cm; o = 24 cm."
+      },
+      {
+        "id": "w9",
+        "level": "bonus",
+        "space": 5,
+        "text": "Trojuholník má strany 5 cm a 12 cm a obsah 15 cm². Aký veľký môže byť uhol medzi týmito stranami? Uveď obe možnosti.",
+        "answer": "15 = ½ · 5 · 12 · sin γ = 30 · sin γ, sin γ = ½, γ = 30° alebo γ = 150°."
       }
     ]
   }
