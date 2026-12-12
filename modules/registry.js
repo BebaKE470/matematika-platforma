@@ -1125,43 +1125,45 @@
   {
     id: '2-u05-h033', year: 2, unit: "Základy geometrie trojuholníkov", unitOrder: 5,
     topic: "Zhodnosť a podobnosť trojuholníkov,", lesson: "Hodina 33", lessonOrder: 33,
-    time: "22–28 min", status: 'ready',
-    type: "Pochopenie → nový pojem → precvičenie → hľadanie chyby → aplikácia → zápis do zošita → argumentácia → záver",
+    time: "35–45 min", status: 'ready',
+    type: "Pochopenie → zhodnosť → podobnosť a k → obvod a obsah → výška podľa tieňa → precvičenie → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["zhodnosť trojuholníkov", "podobnosť a koeficient podobnosti", "argumentácia"],
     file: "modules/2-rocnik/zaklady-geometrie-trojuholnikov/33-zhodnost-a-podobnost-trojuholnikov.js"
   },
   {
     id: '2-u05-h034', year: 2, unit: "Základy geometrie trojuholníkov", unitOrder: 5,
     topic: "Klasifikácia a vlastnosti trojuholníkov", lesson: "Hodina 34", lessonOrder: 34,
-    time: "22–28 min", status: 'ready',
-    type: "Pochopenie → nové pravidlo → precvičenie → hľadanie chyby → aplikácia → zápis do zošita → argumentácia → záver",
+    time: "35–45 min", status: 'ready',
+    type: "Pochopenie → uhly v trojuholníku → klasifikácia → trojuholníková nerovnosť → precvičenie → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["klasifikácia trojuholníkov", "trojuholníková nerovnosť", "argumentácia"],
     file: "modules/2-rocnik/zaklady-geometrie-trojuholnikov/34-klasifikacia-a-vlastnosti-trojuholnikov.js"
   },
   {
     id: '2-u05-h035', year: 2, unit: "Základy geometrie trojuholníkov", unitOrder: 5,
     topic: "Uhol a jeho veľkosť, Uhlová a oblúková miera", lesson: "Hodina 35", lessonOrder: 35,
-    time: "20–26 min", status: 'ready',
-    type: "Pochopenie → nový pojem → precvičenie → hľadanie chyby → aplikácia → zápis do zošita → argumentácia → záver",
+    time: "35–45 min", status: 'ready',
+    type: "Pochopenie → radián na obrázku → 180° = π → dĺžka oblúka → precvičenie → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["pojem radiánu", "vzťah stupňov a radiánov", "argumentácia"],
     file: "modules/2-rocnik/zaklady-geometrie-trojuholnikov/35-uhol-a-jeho-velkost-uhlova-a-oblukova-miera.js"
   },
   {
     id: '2-u05-h036', year: 2, unit: "Základy geometrie trojuholníkov", unitOrder: 5,
     topic: "Prevody uhlov", lesson: "Hodina 36", lessonOrder: 36,
-    time: "20–26 min", status: 'ready',
-    type: "Pochopenie → prevodové vzorce → precvičenie → hľadanie chyby → zápis do zošita → argumentácia → záver",
+    time: "35–45 min", status: 'ready',
+    type: "Pochopenie → prevody úvahou a vzorcom → väčšie uhly → precvičenie → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["prevod stupňov na radiány", "prevod radiánov na stupne", "argumentácia"],
     file: "modules/2-rocnik/zaklady-geometrie-trojuholnikov/36-prevody-uhlov.js"
   },
   {
     id: '2-u05-h037', year: 2, unit: "Základy geometrie trojuholníkov", unitOrder: 5,
     topic: "Systematizácia učiva, previerka", lesson: "Hodina 37", lessonOrder: 37,
-    time: "18–24 min", status: 'ready',
-    type: "Zhrnutie → pestrá zmes úloh → hľadanie chyby → zápis do zošita → argumentácia → záver",
+    time: "35–45 min", status: 'ready',
+    type: "Prehľad celku → zmes úloh → hľadanie chyby → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["kombinácia zručností celého celku", "kritické myslenie", "argumentácia"],
     file: "modules/2-rocnik/zaklady-geometrie-trojuholnikov/37-systematizacia-uciva-previerka.js"
   },
+  {"id": "2-u05-h037p", "year": 2, "unit": "Základy geometrie trojuholníkov", "unitOrder": 5, "topic": "Príprava na písomku zo základov geometrie trojuholníkov", "lesson": "Hodina 37 – príprava na písomku", "lessonOrder": 37, "time": "45 min", "status": "ready", "kind": "exam", "type": "Príprava na písomku po krokoch v mobile → automatické body za postup → rozbor chýb učiteľkou", "skills": ["zhodnosť a podobnosť","klasifikácia a nerovnosť","radiány a prevody uhlov"], "file": "modules/2-rocnik/zaklady-geometrie-trojuholnikov/37p-priprava-na-pisomku-zaklady-geometrie-trojuholnikov.js"},
+  {"id": "2-u05-h037b", "year": 2, "unit": "Základy geometrie trojuholníkov", "unitOrder": 5, "topic": "Písomka zo základov geometrie trojuholníkov", "lesson": "Hodina 37 – písomka", "lessonOrder": 37, "time": "45 min", "status": "ready", "kind": "exam", "type": "Písomka po krokoch v mobile → automatické body za postup → oprava a známka učiteľkou", "skills": ["zhodnosť a podobnosť","klasifikácia a nerovnosť","radiány a prevody uhlov"], "file": "modules/2-rocnik/zaklady-geometrie-trojuholnikov/37b-pisomka-zaklady-geometrie-trojuholnikov.js"},
 
   // 2.06 · Pravouhlý trojuholník a jeho vlastnosti
   {
