@@ -41,7 +41,7 @@ MathPlatform.registerModule({
       "či žiak dokáže svoje rozhodnutie stručne matematicky zdôvodniť"
     ],
     "partialUse": [
-      "Ak má ísť o klasifikovanú previerku, odporúča sa hlavná písomná časť bez okamžitej spätnej väzby platformy; tento modul možno použiť pred ňou na opakovanie alebo po nej na rozbor a nápravu chýb.",
+      "Na klasifikovanú previerku slúži online písomka po krokoch 1-u04-h043b (skupiny A a B, 34 b + bonus, hodnotenie postupu). Tento modul slúži pred ňou na opakovanie s okamžitou spätnou väzbou alebo po nej na rozbor a nápravu chýb.",
       "Metódy a formy: riadený a heuristický rozhovor, demonštrácia s otázkami, problémová úloha, krátka práca vo dvojiciach, individuálna práca a formatívna spätná väzba; podľa charakteru hodiny sa ich pomer mení.",
       "Pomôcky: tabuľa, zošit, písacie potreby, číselná os alebo jej náčrt, projektor/interaktívna tabuľa a platforma; kalkulačka iba tam, kde výpočet nie je cieľom učenia.",
       "Medzipredmetové vzťahy: fyzika a odborné predmety – rozsahy, tolerancie, meranie a prípustné hodnoty; informatika – presný zápis podmienok.",

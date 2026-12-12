@@ -10,6 +10,8 @@ module.exports = {
   '1-u03-h037b': require('./1-u03-h037b.js'),
   '1-u03-h037s': require('./1-u03-h037s.js'),
   '1-u03-h037p': require('./1-u03-h037p.js'),
+  '1-u04-h043b': require('./1-u04-h043b.js'),
+  '1-u04-h043p': require('./1-u04-h043p.js'),
   '2-u03-h023': require('./2-u03-h023.js'),
   '2-u03-h023p': require('./2-u03-h023p.js'),
   '2-u04-h028b': require('./2-u04-h028b.js'),

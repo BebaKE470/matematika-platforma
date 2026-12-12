@@ -447,40 +447,40 @@
   {
     id: '1-u04-h038', year: 1, unit: "Absolútna hodnota a intervaly", unitOrder: 4,
     topic: "Absolútna hodnota reálnych čísel", lesson: "Hodina 38", lessonOrder: 38,
-    time: "15–18 min", status: 'ready',
-    type: "Pochopenie → nový pojem → overenie → prepojenie → zápis do zošita → hľadanie chyby → vysvetlenie → záver",
+    time: "30–40 min", status: 'ready',
+    type: "Pochopenie → nový pojem → počítanie → vzdialenosť dvoch čísel → overenie → hľadanie chyby → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["porozumenie","reprezentácie","kritické myslenie","matematická komunikácia"],
     file: "modules/1-rocnik/absolutna-hodnota-a-intervaly/38-absolutna-hodnota-realnych-cisel.js"
   },
   {
     id: '1-u04-h039', year: 1, unit: "Absolútna hodnota a intervaly", unitOrder: 4,
     topic: "Intervaly", lesson: "Hodina 39", lessonOrder: 39,
-    time: "15–18 min", status: 'ready',
-    type: "Pochopenie → nový pojem → overenie → hľadanie chyby → zápis do zošita → vysvetlenie → záver",
+    time: "30–40 min", status: 'ready',
+    type: "Pochopenie → nový pojem → všetky typy intervalov → overenie → hľadanie chyby → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["presný zápis","kritické myslenie","matematická komunikácia"],
     file: "modules/1-rocnik/absolutna-hodnota-a-intervaly/39-intervaly.js"
   },
   {
     id: '1-u04-h040', year: 1, unit: "Absolútna hodnota a intervaly", unitOrder: 4,
     topic: "Zjednotenie a prienik intervalov", lesson: "Hodina 40", lessonOrder: 40,
-    time: "15–18 min", status: 'ready',
-    type: "Pochopenie → nový pojem → overenie → prenos → hľadanie chyby → zápis do zošita → argumentácia → záver",
+    time: "30–40 min", status: 'ready',
+    type: "Pochopenie → rozbor na osi → krajné body → overenie → hľadanie chyby → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["prienik","zjednotenie","kritické myslenie","argumentácia"],
     file: "modules/1-rocnik/absolutna-hodnota-a-intervaly/40-zjednotenie-a-prienik-intervalov.js"
   },
   {
     id: '1-u04-h041', year: 1, unit: "Absolútna hodnota a intervaly", unitOrder: 4,
     topic: "Aplikácia intervalov", lesson: "Hodina 41", lessonOrder: 41,
-    time: "15–18 min", status: 'ready',
-    type: "Pochopenie → aplikácia → prepojenie → rozhodovanie → zápis do zošita → vysvetlenie → záver",
+    time: "30–40 min", status: 'ready',
+    type: "Pochopenie → slová a tolerancia → aplikácia → rozhodovanie → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["modelovanie","interpretácia","kritické myslenie"],
     file: "modules/1-rocnik/absolutna-hodnota-a-intervaly/41-aplikacia-intervalov.js"
   },
   {
     id: '1-u04-h042', year: 1, unit: "Absolútna hodnota a intervaly", unitOrder: 4,
     topic: "Riešenie úloh", lesson: "Hodina 42", lessonOrder: 42,
-    time: "16–20 min", status: 'ready',
-    type: "Pochopenie → nový pojem → prepojenie → prenos → hľadanie chyby → zápis do zošita → argumentácia → záver",
+    time: "35–45 min", status: 'ready',
+    type: "Pochopenie → |x − a| < r → rovnice a „väčšie ako“ → prenos → hľadanie chyby → zbierka (základ/rozšírenie/bonus) → záver",
     skills: ["reprezentácie","kritické myslenie","argumentácia"],
     file: "modules/1-rocnik/absolutna-hodnota-a-intervaly/42-riesenie-uloh.js"
   },
@@ -492,6 +492,8 @@
     skills: ["absolútna hodnota","intervaly","prienik","zjednotenie","praktická interpretácia","reprezentácie","kritické myslenie","argumentácia"],
     file: "modules/1-rocnik/absolutna-hodnota-a-intervaly/43-previerka.js"
   },
+  {"id": "1-u04-h043b", "year": 1, "unit": "Absolútna hodnota a intervaly", "unitOrder": 4, "topic": "Písomka z absolútnej hodnoty a intervalov", "lesson": "Hodina 43 – písomka", "lessonOrder": 43, "time": "45 min", "status": "ready", "kind": "exam", "type": "Písomka po krokoch v mobile → automatické body za postup → oprava a známka učiteľkou", "skills": ["absolútna hodnota","intervaly","prienik a zjednotenie","|x − a| < r"], "file": "modules/1-rocnik/absolutna-hodnota-a-intervaly/43b-pisomka-absolutna-hodnota-a-intervaly.js"},
+  {"id": "1-u04-h043p", "year": 1, "unit": "Absolútna hodnota a intervaly", "unitOrder": 4, "topic": "Príprava na písomku z absolútnej hodnoty a intervalov", "lesson": "Hodina 43 – príprava na písomku", "lessonOrder": 43, "time": "45 min", "status": "ready", "kind": "exam", "type": "Príprava na písomku po krokoch v mobile → automatické body za postup → rozbor chýb učiteľkou", "skills": ["absolútna hodnota","intervaly","prienik a zjednotenie","|x − a| < r"], "file": "modules/1-rocnik/absolutna-hodnota-a-intervaly/43p-priprava-na-pisomku-absolutna-hodnota-a-intervaly.js"},
 
   // 1.05 · Mocniny a odmocniny
   {
